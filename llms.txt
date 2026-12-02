@@ -1,0 +1,21 @@
+# Jinbao 技术博客
+
+> Jinbao 用中文记录推荐算法、深度学习、智能体和工程项目。文章包含模型原理、实现示例和实践笔记。
+
+## 按主题浏览
+
+- [推荐算法](https://dongjinbao.com/recsys/)：召回、排序、多任务学习与用户兴趣建模。
+- [深度学习](https://dongjinbao.com/dl/)：神经网络、Transformer、模型微调与训练优化。
+- [Agent](https://dongjinbao.com/agent/)：ReAct、反思、规划和 Agent Skills。
+- [项目](https://dongjinbao.com/projects/)：人群拓展、用户预测与图像分类实践。
+
+## 代表文章
+
+- [MMoE](https://dongjinbao.com/recsys/mmoe/)：用多门控混合专家模型实现多任务学习。
+- [Transformer](https://dongjinbao.com/dl/transformer/)：编码器、解码器、注意力计算与 PyTorch 实现。
+- [ReAct](https://dongjinbao.com/agent/react/)：通过推理、行动与观察构建智能体。
+- [Lookalike 人群拓展](https://dongjinbao.com/projects/lookalike-ac/)：从候选用户中筛选高价值人群。
+
+## 完整页面列表
+
+- [站点地图](https://dongjinbao.com/sitemap.xml)：当前发布的首页、分类页、关于页和文章地址。
