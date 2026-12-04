@@ -25,7 +25,7 @@ jobs:
       - uses: JinbaoSite/markdown-pages@main
       - name: Preserve site files
         run: cp 404.html BingSiteAuth.xml CNAME favicon.ico robots.txt llms.txt _site/
-      - name: Generate sitemap from published pages
+      - name: Set canonical URLs, redirect legacy articles, and generate sitemap
         run: python3 .github/scripts/build_sitemap.py _site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4

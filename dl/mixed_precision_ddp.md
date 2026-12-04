@@ -335,7 +335,7 @@ DDP 默认让 backward 梯度计算和 all-reduce **重叠**，减少通信延�
 
 #### （4）大批次训练 + LAMB/LARS
 
-参考 [optimizers.md](optimizers.md) 中 LAMB 的实现。
+LAMB 如何按参数块缩放更新步长，见[优化器文章的「分块信任比」一节](/dl/optimizers/#2-7-分块信任比)。
 
 ---
 
